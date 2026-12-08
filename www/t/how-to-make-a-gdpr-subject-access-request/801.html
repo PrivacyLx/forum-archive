@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>How to Make a GDPR Subject Access Request - Guides | Guias - PrivacyLx</title>
+    <meta name="description" content="Hello everyone, 
+In this post I will be detailing my attempt at serving a bank with a GDPR subject access request. I’ll let you know how it goes, but we’ll start with the template I will be using to serve this access req&amp;hellip;">
+    <meta name="generator" content="Discourse 3.2.5 - https://github.com/discourse/discourse version 9ed203ed8cdc185c179b87620f1739955f20e825">
+<link rel="icon" type="image/png" href="../../uploads/default/optimized/1X/b777e417fe4dd5ce9ffd6cae56ddd5ed74962a65_2_32x32.svg">
+<link rel="apple-touch-icon" type="image/png" href="../../uploads/default/optimized/1X/b777e417fe4dd5ce9ffd6cae56ddd5ed74962a65_2_180x180.svg">
+<meta name="theme-color" media="all" content="#e5e5e5">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+<link rel="canonical" href="801.html" />
+
+<link rel="search" type="application/opensearchdescription+xml" href="../../opensearch.xml" title="PrivacyLx Search">
+
+    <link href="../../stylesheets/color_definitions_light-privacylx_5_11_659711c528e55f22d0739c4a8bb36e46a82dc020.css" media="all" rel="stylesheet" class="light-scheme"/>
+
+  <link href="../../stylesheets/desktop_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="desktop"  />
+
+
+
+  <link href="../../stylesheets/chat_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="chat"  />
+  <link href="../../stylesheets/checklist_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="checklist"  />
+  <link href="../../stylesheets/discourse-details_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="discourse-details"  />
+  <link href="../../stylesheets/discourse-lazy-videos_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="discourse-lazy-videos"  />
+  <link href="../../stylesheets/discourse-local-dates_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="discourse-local-dates"  />
+  <link href="../../stylesheets/discourse-narrative-bot_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="discourse-narrative-bot"  />
+  <link href="../../stylesheets/discourse-presence_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="discourse-presence"  />
+  <link href="../../stylesheets/docker_manager_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="docker_manager"  />
+  <link href="../../stylesheets/footnote_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="footnote"  />
+  <link href="../../stylesheets/poll_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="poll"  />
+  <link href="../../stylesheets/spoiler-alert_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="spoiler-alert"  />
+  <link href="../../stylesheets/chat_desktop_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="chat_desktop"  />
+  <link href="../../stylesheets/poll_desktop_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="poll_desktop"  />
+
+  <link href="../../stylesheets/desktop_theme_10_6fe1cc2936eb34aead814157e29cad2bf015ca24.css" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="10" data-theme-name="discotoc"/>
+<link href="../../stylesheets/desktop_theme_16_36449c4c0801f30a616f59064e226072b4e02e00.css" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="16" data-theme-name="discourse kanban"/>
+<link href="../../stylesheets/desktop_theme_17_44ae3d96e6e40f44e74565c3c0de9fde196bdac7.css" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="17" data-theme-name="discourse-category-sidebars"/>
+<link href="../../stylesheets/desktop_theme_11_f9d26ef44ee42435ddd818d10ab644232ec0c2e1.css" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="11" data-theme-name="light theme"/>
+<link href="../../stylesheets/desktop_theme_22_b2a340e5bd5f54763e28342c700e7f09d0bb73f9.css" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="22" data-theme-name="kanban-center"/>
+
+    
+    
+        <link rel="alternate nofollow" type="application/rss+xml" title="RSS feed of &#39;How to Make a GDPR Subject Access Request&#39;" href="/t/how-to-make-a-gdpr-subject-access-request/801.rss" />
+    <meta property="og:site_name" content="PrivacyLx" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="http://localhost/uploads/default/original/1X/3879ebef932f2d6ad4ef0bdded89a4b7a23312fb.png" />
+<meta property="og:image" content="http://localhost/uploads/default/original/1X/3879ebef932f2d6ad4ef0bdded89a4b7a23312fb.png" />
+<meta property="og:url" content="http://localhost/t/how-to-make-a-gdpr-subject-access-request/801" />
+<meta name="twitter:url" content="http://localhost/t/how-to-make-a-gdpr-subject-access-request/801" />
+<meta property="og:title" content="How to Make a GDPR Subject Access Request" />
+<meta name="twitter:title" content="How to Make a GDPR Subject Access Request" />
+<meta property="og:description" content="Hello everyone,  In this post I will be detailing my attempt at serving a bank with a GDPR subject access request. I’ll let you know how it goes, but we’ll start with the template I will be using to serve this access request. The template is in Portuguese.   Caro Senhor ou Senhora,  Estou a escrever para fazer formalmente um “Subject Access Request” para uma cópia da informação que possui sobre mim, à qual tenho direito ao abrigo do Regulamento Geral de Protecção de Dados de 2018.  Pode identifi..." />
+<meta name="twitter:description" content="Hello everyone,  In this post I will be detailing my attempt at serving a bank with a GDPR subject access request. I’ll let you know how it goes, but we’ll start with the template I will be using to serve this access request. The template is in Portuguese.   Caro Senhor ou Senhora,  Estou a escrever para fazer formalmente um “Subject Access Request” para uma cópia da informação que possui sobre mim, à qual tenho direito ao abrigo do Regulamento Geral de Protecção de Dados de 2018.  Pode identifi..." />
+<meta property="og:article:section" content="Learn | Aprender" />
+<meta property="og:article:section:color" content="9EB83B" />
+<meta property="og:article:section" content="Guides | Guias" />
+<meta property="og:article:section:color" content="3AB54A" />
+<meta property="og:article:tag" content="en" />
+<meta property="og:article:tag" content="gdpr" />
+<meta property="og:article:tag" content="template" />
+<meta property="og:article:tag" content="pt" />
+<meta name="twitter:label1" value="Reading time" />
+<meta name="twitter:data1" value="1 mins 🕑" />
+<meta name="twitter:label2" value="Likes" />
+<meta name="twitter:data2" value="12 ❤" />
+<meta property="article:published_time" content="2021-04-20T15:35:14+00:00" />
+<meta property="og:ignore_canonical" content="true" />
+
+
+    
+  <link rel="stylesheet" href="../../archive.css">
+</head>
+  <body class="crawler ">
+    
+<link rel="preload" href="../../theme-javascripts/50cc37bb49573b1d1b7ff9724f51652b944a8fa6.js" as="script">
+<script defer="" src="../../theme-javascripts/50cc37bb49573b1d1b7ff9724f51652b944a8fa6.js" data-theme-id="15"></script>
+
+    <header class="archive-header" data-archive-skin><div class="inner"><a class="logo" href="../../index.html"><img src="../../uploads/default/original/1X/b777e417fe4dd5ce9ffd6cae56ddd5ed74962a65.svg" alt=""><span>PrivacyLx</span></a><nav><a href="../../index.html">Latest</a><a href="../../categories.html">Categories</a></nav></div><div class="archive-banner"><strong>Read-only archive.</strong> This is an archive of the forum, which was retired in 2026. You can browse the content, but posting and logging in are no longer possible.</div></header>
+
+    <div id="main-outlet" class="wrap" role="main">
+        <div id="topic-title">
+    <h1>
+      <a href="801.html">How to Make a GDPR Subject Access Request</a>
+    </h1>
+
+      <div class="topic-category" itemscope itemtype="http://schema.org/BreadcrumbList">
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="../../c/learn/guides/47.html" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #9EB83B'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Learn | Aprender</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="1" />
+          </span>
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="../../c/learn/guides/47.html" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #3AB54A'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Guides | Guias</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="2" />
+          </span>
+      </div>
+
+      <div class="topic-category">
+        <div class='discourse-tags list-tags'>
+            <a href='../../tag/en.html' class='discourse-tag' rel="tag">en</a>, 
+            <a href='../../tag/gdpr.html' class='discourse-tag' rel="tag">gdpr</a>, 
+            <a href='../../tag/template.html' class='discourse-tag' rel="tag">template</a>, 
+            <a href='../../tag/pt.html' class='discourse-tag' rel="tag">pt</a>
+        </div>
+      </div>
+  </div>
+
+  
+
+    <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <meta itemprop='headline' content='How to Make a GDPR Subject Access Request'>
+      <link itemprop='url' href='801.html'>
+      <meta itemprop='datePublished' content='2020-07-09T13:19:28Z'>
+        <meta itemprop='articleSection' content='Guides | Guias'>
+      <meta itemprop='keywords' content='en, gdpr, template, pt'>
+      <div itemprop='publisher' itemscope itemtype="http://schema.org/Organization">
+        <meta itemprop='name' content='PrivacyLx'>
+          <div itemprop='logo' itemscope itemtype="http://schema.org/ImageObject">
+            <meta itemprop='url' content='http://localhost/uploads/default/original/1X/b777e417fe4dd5ce9ffd6cae56ddd5ed74962a65.svg'>
+          </div>
+      </div>
+
+
+          <div id='post_1'  class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/kgallagher/25/348_2.png" alt=""><span class="username"><span itemprop='name'>kgallagher</span></span>
+                
+              </span>
+
+                <link itemprop="mainEntityOfPage" href="801.html">
+
+
+              <span class="crawler-post-infos">
+                  <time  datetime='2020-07-09T13:19:28Z' class='post-time'>
+                    July 9, 2020,  1:19pm
+                  </time>
+                  <meta itemprop='dateModified' content='2021-04-20T15:35:13Z'>
+              <span itemprop='position'>1</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>Hello everyone,</p>
+<p>In this post I will be detailing my attempt at serving a bank with a GDPR subject access request. I’ll let you know how it goes, but we’ll start with the template I will be using to serve this access request. The template is in Portuguese.</p>
+<blockquote>
+<p>Caro Senhor ou Senhora,</p>
+<p>Estou a escrever para fazer formalmente um “Subject Access Request” para uma cópia da informação que possui sobre mim, à qual tenho direito ao abrigo do Regulamento Geral de Protecção de Dados de 2018.</p>
+<p>Pode identificar os meus registos utilizando as seguintes informações:</p>
+<p>Nome completo:</p>
+<p>NIF:</p>
+<p>Por favor, forneça os dados sobre mim a que tenho direito ao abrigo da lei de protecção de dados, incluindo</p>
+<p>confirmação de que está a processar os meus dados pessoais;</p>
+<p>uma cópia dos meus dados pessoais;</p>
+<p>as finalidades do seu tratamento;</p>
+<p>as categorias de dados pessoais em questão;</p>
+<p>os destinatários a quem divulga os meus dados pessoais;</p>
+<p>o seu período de conservação para guardar os meus dados pessoais;</p>
+<p>confirmação da existência do meu direito de solicitar a rectificação, apagamento ou restrição de se opor a esse tratamento;</p>
+<p>confirmação do meu direito de apresentar uma reclamação junto do CNPD ou de outra autoridade de controlo;</p>
+<p>informação sobre a fonte dos dados;</p>
+<p>a existência de qualquer tomada de decisão automatizada (incluindo a definição de perfis); e</p>
+<p>as salvaguardas que fornece se transferir os meus dados pessoais para um país terceiro ou organização internacional.</p>
+<p>Aguardo com expectativa a sua resposta a este pedido de dados de acordo com o Regulamento Geral de Protecção de Dados. Se normalmente não tratar destes pedidos, queira transmitir esta carta ao seu Responsável pela Protecção de Dados, ou membro do pessoal relevante.</p>
+<p>Com os melhores cumprimentos,</p>
+<p>Name</p>
+</blockquote>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="3" />
+              <span class='post-likes'>3 Likes</span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+          <div id='post_2' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/kgallagher/25/348_2.png" alt=""><span class="username"><span itemprop='name'>kgallagher</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-07-09T14:15:26Z' class='post-time'>
+                    July 9, 2020,  2:15pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-07-09T14:15:26Z'>
+              <span itemprop='position'>2</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>We received a phone reply and an email reply saying that they have no idea what this is or who to forward it to. We told them, in politer words, “Figure it out.”</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="1" />
+              <span class='post-likes'>1 Like</span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="1" />
+              </div>
+
+          </div>
+          <div id='post_3' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/core/25/6_2.png" alt=""><span class="username"><span itemprop='name'>core</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-07-09T15:21:37Z' class='post-time'>
+                    July 9, 2020,  3:21pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-07-09T15:21:37Z'>
+              <span itemprop='position'>3</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>For sure a bank has a data protection officer… They’ll figure it out</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="1" />
+              <span class='post-likes'>1 Like</span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="1" />
+              </div>
+
+          </div>
+          <div id='post_4' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../letter_avatar_proxy/v4/letter/p/bbce88/25.png" alt=""><span class="username"><span itemprop='name'>paulo</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-04T16:40:32Z' class='post-time'>
+                    August 4, 2020,  4:40pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-04T16:40:32Z'>
+              <span itemprop='position'>4</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>Any developments on this?</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="1" />
+              <span class='post-likes'>1 Like</span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="1" />
+              </div>
+
+          </div>
+          <div id='post_5' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/core/25/6_2.png" alt=""><span class="username"><span itemprop='name'>core</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-04T21:58:41Z' class='post-time'>
+                    August 4, 2020,  9:58pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-04T21:58:42Z'>
+              <span itemprop='position'>5</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p><span class="mention">@kgallagher</span></p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="1" />
+              </div>
+
+          </div>
+          <div id='post_6' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/kgallagher/25/348_2.png" alt=""><span class="username"><span itemprop='name'>kgallagher</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-05T17:19:36Z' class='post-time'>
+                    August 5, 2020,  5:19pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-05T17:19:36Z'>
+              <span itemprop='position'>6</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>I still have no reply.</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="1" />
+              </div>
+
+          </div>
+          <div id='post_7' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/core/25/6_2.png" alt=""><span class="username"><span itemprop='name'>core</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-05T18:52:03Z' class='post-time'>
+                    August 5, 2020,  6:52pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-05T18:52:03Z'>
+              <span itemprop='position'>7</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>As expetect. If they took longer than a month, they are actually violating the law…</p>
+<p>But they are probably going to tell you you didn’t reach out through a propper means or some other bs excuse</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="1" />
+              </div>
+
+          </div>
+          <div id='post_8' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/kgallagher/25/348_2.png" alt=""><span class="username"><span itemprop='name'>kgallagher</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-14T20:56:23Z' class='post-time'>
+                    August 14, 2020,  8:56pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-14T20:56:23Z'>
+              <span itemprop='position'>8</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>They did take longer than a month, and still no word. Not sure how to proceed, but I’m considering my options.</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+          <div id='post_9' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../letter_avatar_proxy/v4/letter/p/bbce88/25.png" alt=""><span class="username"><span itemprop='name'>paulo</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-30T10:33:38Z' class='post-time'>
+                    August 30, 2020, 10:33am
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-30T10:33:38Z'>
+              <span itemprop='position'>9</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>I just saw <a href="https://dl.acm.org/doi/abs/10.1145/3407023.3407057" rel="nofollow noopener">a paper where they tested the compliance of mobile app vendors with Subject Access Requests</a>. It doesn’t look good, which I suppose is not surprising, and it’s getting worse with time. The paper is about apps, but they do cite a few studies in other domains.</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+          <div id='post_10' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../letter_avatar_proxy/v4/letter/p/bbce88/25.png" alt=""><span class="username"><span itemprop='name'>paulo</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-31T18:48:45Z' class='post-time'>
+                    August 31, 2020,  6:48pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-31T18:48:45Z'>
+              <span itemprop='position'>10</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>Also related to this: <a href="https://www.politico.eu/article/have-a-gdpr-complaint-skip-the-regulator-and-take-it-to-court/" rel="nofollow noopener">Have a GDPR complaint? Skip the regulator and take it to court</a>.</p>
+<p>If this takes off (they talk about class actions possibly becoming more common in Europe), it will be interesting to see the consequences.</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="2" />
+              <span class='post-likes'>2 Likes</span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="1" />
+              </div>
+
+          </div>
+          <div id='post_11' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/core/25/6_2.png" alt=""><span class="username"><span itemprop='name'>core</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-31T20:50:09Z' class='post-time'>
+                    August 31, 2020,  8:50pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-31T20:50:09Z'>
+              <span itemprop='position'>11</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>This would be nice indeed. Especially in Portugal…</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+          <div id='post_12' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../letter_avatar_proxy/v4/letter/p/bbce88/25.png" alt=""><span class="username"><span itemprop='name'>paulo</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-10-13T18:04:56Z' class='post-time'>
+                    October 13, 2020,  6:04pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-10-13T18:04:56Z'>
+              <span itemprop='position'>12</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>It’s been quite a while and I presume still no response, so this paper I just saw about data protection frustration in the Netherlands may be appropriate.</p>
+<aside class="onebox pdf">
+  <header class="source">
+      <a href="https://www.ivir.nl/publicaties/download/EDPLR_2020_3.pdf" target="_blank" rel="nofollow noopener">ivir.nl</a>
+  </header>
+  <article class="onebox-body">
+    <a href="https://www.ivir.nl/publicaties/download/EDPLR_2020_3.pdf" target="_blank" rel="nofollow noopener"><span class="pdf-onebox-logo"></span></a>
+<h3><a href="https://www.ivir.nl/publicaties/download/EDPLR_2020_3.pdf" target="_blank" rel="nofollow noopener">EDPLR_2020_3.pdf</a></h3>
+
+<p class="filesize">230.44 KB</p>
+
+  </article>
+  <div class="onebox-metadata">
+    
+    
+  </div>
+  <div style="clear: both"></div>
+</aside>
+
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="3" />
+              <span class='post-likes'>3 Likes</span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+          <div id='post_13' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/kgallagher/25/348_2.png" alt=""><span class="username"><span itemprop='name'>kgallagher</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2021-04-20T15:36:11Z' class='post-time'>
+                    April 20, 2021,  3:36pm
+                  </time>
+                  <meta itemprop='dateModified' content='2021-04-20T15:36:11Z'>
+              <span itemprop='position'>13</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>I revived this idea. I found the email address of the DPO and sent it to them. We’ll see if I get a response.</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="1" />
+              <span class='post-likes'>1 Like</span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+    </div>
+
+
+  
+
+
+
+
+    </div>
+    <footer class="container wrap">
+  <nav class='crawler-nav'>
+    <ul>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='../../index.html' itemprop="url">Home </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='../../categories.html' itemprop="url">Categories </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='../../guidelines.html' itemprop="url">FAQ/Guidelines </a>
+        </span>
+      </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='../../tos.html' itemprop="url">Terms of Service </a>
+          </span>
+        </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='../../privacy.html' itemprop="url">Privacy Policy </a>
+          </span>
+        </li>
+    </ul>
+  </nav>
+  <p class='powered-by-link'>Powered by <a href="https://www.discourse.org">Discourse</a>, archived as a static site</p>
+</footer>
+
+    
+    
+  </body>
+  
+</html>

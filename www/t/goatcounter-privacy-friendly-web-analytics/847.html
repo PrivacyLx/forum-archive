@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Goatcounter - Privacy-friendly web analytics - Tools | Ferramentas - PrivacyLx</title>
+    <meta name="description" content="I came across a blog post on how to develop a privacy-friendly web analytics platform. It’s inspired by Goatcounter, which claims it doesn’t need a GDPR consent notice because it doesn’t use unique identifiers. 
+It’s ope&amp;hellip;">
+    <meta name="generator" content="Discourse 3.2.5 - https://github.com/discourse/discourse version 9ed203ed8cdc185c179b87620f1739955f20e825">
+<link rel="icon" type="image/png" href="../../uploads/default/optimized/1X/b777e417fe4dd5ce9ffd6cae56ddd5ed74962a65_2_32x32.svg">
+<link rel="apple-touch-icon" type="image/png" href="../../uploads/default/optimized/1X/b777e417fe4dd5ce9ffd6cae56ddd5ed74962a65_2_180x180.svg">
+<meta name="theme-color" media="all" content="#e5e5e5">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0, user-scalable=yes, viewport-fit=cover">
+<link rel="canonical" href="847.html" />
+
+<link rel="search" type="application/opensearchdescription+xml" href="../../opensearch.xml" title="PrivacyLx Search">
+
+    <link href="../../stylesheets/color_definitions_light-privacylx_5_11_659711c528e55f22d0739c4a8bb36e46a82dc020.css" media="all" rel="stylesheet" class="light-scheme"/>
+
+  <link href="../../stylesheets/desktop_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="desktop"  />
+
+
+
+  <link href="../../stylesheets/chat_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="chat"  />
+  <link href="../../stylesheets/checklist_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="checklist"  />
+  <link href="../../stylesheets/discourse-details_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="discourse-details"  />
+  <link href="../../stylesheets/discourse-lazy-videos_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="discourse-lazy-videos"  />
+  <link href="../../stylesheets/discourse-local-dates_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="discourse-local-dates"  />
+  <link href="../../stylesheets/discourse-narrative-bot_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="discourse-narrative-bot"  />
+  <link href="../../stylesheets/discourse-presence_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="discourse-presence"  />
+  <link href="../../stylesheets/docker_manager_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="docker_manager"  />
+  <link href="../../stylesheets/footnote_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="footnote"  />
+  <link href="../../stylesheets/poll_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="poll"  />
+  <link href="../../stylesheets/spoiler-alert_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="spoiler-alert"  />
+  <link href="../../stylesheets/chat_desktop_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="chat_desktop"  />
+  <link href="../../stylesheets/poll_desktop_3e6ea83a66a17b689a2f18ed4082da437520c6ff.css" media="all" rel="stylesheet" data-target="poll_desktop"  />
+
+  <link href="../../stylesheets/desktop_theme_10_6fe1cc2936eb34aead814157e29cad2bf015ca24.css" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="10" data-theme-name="discotoc"/>
+<link href="../../stylesheets/desktop_theme_16_36449c4c0801f30a616f59064e226072b4e02e00.css" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="16" data-theme-name="discourse kanban"/>
+<link href="../../stylesheets/desktop_theme_17_44ae3d96e6e40f44e74565c3c0de9fde196bdac7.css" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="17" data-theme-name="discourse-category-sidebars"/>
+<link href="../../stylesheets/desktop_theme_11_f9d26ef44ee42435ddd818d10ab644232ec0c2e1.css" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="11" data-theme-name="light theme"/>
+<link href="../../stylesheets/desktop_theme_22_b2a340e5bd5f54763e28342c700e7f09d0bb73f9.css" media="all" rel="stylesheet" data-target="desktop_theme" data-theme-id="22" data-theme-name="kanban-center"/>
+
+    
+    
+        <link rel="alternate nofollow" type="application/rss+xml" title="RSS feed of &#39;Goatcounter - Privacy-friendly web analytics&#39;" href="/t/goatcounter-privacy-friendly-web-analytics/847.rss" />
+    <meta property="og:site_name" content="PrivacyLx" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:image" content="http://localhost/uploads/default/original/1X/3879ebef932f2d6ad4ef0bdded89a4b7a23312fb.png" />
+<meta property="og:image" content="http://localhost/uploads/default/original/1X/3879ebef932f2d6ad4ef0bdded89a4b7a23312fb.png" />
+<meta property="og:url" content="http://localhost/t/goatcounter-privacy-friendly-web-analytics/847" />
+<meta name="twitter:url" content="http://localhost/t/goatcounter-privacy-friendly-web-analytics/847" />
+<meta property="og:title" content="Goatcounter - Privacy-friendly web analytics" />
+<meta name="twitter:title" content="Goatcounter - Privacy-friendly web analytics" />
+<meta property="og:description" content="I came across a blog post on how to develop a privacy-friendly web analytics platform. It’s inspired by Goatcounter, which claims it doesn’t need a GDPR consent notice because it doesn’t use unique identifiers.  It’s open source and can be self-hosted, but it is also available for free, for non-commercial uses, at goatcounter.com." />
+<meta name="twitter:description" content="I came across a blog post on how to develop a privacy-friendly web analytics platform. It’s inspired by Goatcounter, which claims it doesn’t need a GDPR consent notice because it doesn’t use unique identifiers.  It’s open source and can be self-hosted, but it is also available for free, for non-commercial uses, at goatcounter.com." />
+<meta property="og:article:section" content="Learn | Aprender" />
+<meta property="og:article:section:color" content="9EB83B" />
+<meta property="og:article:section" content="Tools | Ferramentas" />
+<meta property="og:article:section:color" content="9EB83B" />
+<meta name="twitter:label1" value="Reading time" />
+<meta name="twitter:data1" value="1 mins 🕑" />
+<meta name="twitter:label2" value="Likes" />
+<meta name="twitter:data2" value="4 ❤" />
+<meta property="article:published_time" content="2020-08-12T20:14:34+00:00" />
+<meta property="og:ignore_canonical" content="true" />
+
+
+    
+  <link rel="stylesheet" href="../../archive.css">
+</head>
+  <body class="crawler ">
+    
+<link rel="preload" href="../../theme-javascripts/50cc37bb49573b1d1b7ff9724f51652b944a8fa6.js" as="script">
+<script defer="" src="../../theme-javascripts/50cc37bb49573b1d1b7ff9724f51652b944a8fa6.js" data-theme-id="15"></script>
+
+    <header class="archive-header" data-archive-skin><div class="inner"><a class="logo" href="../../index.html"><img src="../../uploads/default/original/1X/b777e417fe4dd5ce9ffd6cae56ddd5ed74962a65.svg" alt=""><span>PrivacyLx</span></a><nav><a href="../../index.html">Latest</a><a href="../../categories.html">Categories</a></nav></div><div class="archive-banner"><strong>Read-only archive.</strong> This is an archive of the forum, which was retired in 2026. You can browse the content, but posting and logging in are no longer possible.</div></header>
+
+    <div id="main-outlet" class="wrap" role="main">
+        <div id="topic-title">
+    <h1>
+      <a href="847.html">Goatcounter - Privacy-friendly web analytics</a>
+    </h1>
+
+      <div class="topic-category" itemscope itemtype="http://schema.org/BreadcrumbList">
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="../../c/learn/privacy-tools/14.html" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #9EB83B'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Learn | Aprender</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="1" />
+          </span>
+          <span itemprop="itemListElement" itemscope itemtype="http://schema.org/ListItem">
+            <a href="../../c/learn/privacy-tools/14.html" class="badge-wrapper bullet" itemprop="item">
+              <span class='badge-category-bg' style='background-color: #9EB83B'></span>
+              <span class='badge-category clear-badge'>
+                <span class='category-name' itemprop='name'>Tools | Ferramentas</span>
+              </span>
+            </a>
+            <meta itemprop="position" content="2" />
+          </span>
+      </div>
+
+  </div>
+
+  
+
+    <div itemscope itemtype='http://schema.org/DiscussionForumPosting'>
+      <meta itemprop='headline' content='Goatcounter - Privacy-friendly web analytics'>
+      <link itemprop='url' href='847.html'>
+      <meta itemprop='datePublished' content='2020-08-12T20:14:34Z'>
+        <meta itemprop='articleSection' content='Tools | Ferramentas'>
+      <meta itemprop='keywords' content=''>
+      <div itemprop='publisher' itemscope itemtype="http://schema.org/Organization">
+        <meta itemprop='name' content='PrivacyLx'>
+          <div itemprop='logo' itemscope itemtype="http://schema.org/ImageObject">
+            <meta itemprop='url' content='http://localhost/uploads/default/original/1X/b777e417fe4dd5ce9ffd6cae56ddd5ed74962a65.svg'>
+          </div>
+      </div>
+
+
+          <div id='post_1'  class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../letter_avatar_proxy/v4/letter/p/bbce88/25.png" alt=""><span class="username"><span itemprop='name'>paulo</span></span>
+                
+              </span>
+
+                <link itemprop="mainEntityOfPage" href="847.html">
+
+
+              <span class="crawler-post-infos">
+                  <time  datetime='2020-08-12T20:14:34Z' class='post-time'>
+                    August 12, 2020,  8:14pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-12T20:14:34Z'>
+              <span itemprop='position'>1</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>I came across a <a href="https://healeycodes.com/privacy-focused-analytics-from-scratch/" rel="nofollow noopener">blog post on how to develop a privacy-friendly web analytics platform</a>. It’s inspired by <a href="https://github.com/zgoat/goatcounter" rel="nofollow noopener">Goatcounter</a>, which claims it doesn’t need a GDPR consent notice because it doesn’t use unique identifiers.</p>
+<p>It’s open source and can be self-hosted, but it is also available for free, for non-commercial uses, at <a href="http://goatcounter.com" rel="nofollow noopener">goatcounter.com</a>.</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="1" />
+              <span class='post-likes'>1 Like</span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+          <div id='post_2' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/core/25/6_2.png" alt=""><span class="username"><span itemprop='name'>core</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-17T11:00:58Z' class='post-time'>
+                    August 17, 2020, 11:00am
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-17T11:00:58Z'>
+              <span itemprop='position'>2</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>Thanks for bringing this up. I’ve also heard about <a href="https://matomo.org/">Matomo</a> (previously called Piwik).</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+          <div id='post_3' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../letter_avatar_proxy/v4/letter/p/bbce88/25.png" alt=""><span class="username"><span itemprop='name'>paulo</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-17T21:05:15Z' class='post-time'>
+                    August 17, 2020,  9:05pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-17T21:05:15Z'>
+              <span itemprop='position'>3</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>I have used Piwik before, and I still have a site using Matomo, with the strictest settings (for instance, using only the first two bytes of the IP address) but it does still need a GDPR notice.</p>
+<p>It should be noted that the <a href="https://www.goatcounter.com/gdpr" rel="nofollow noopener">goatcounter page</a> says it <em>probably</em> doesn’t need a GDPR notice, and they caution users about it (if in doubt, get legal advice).</p>
+<p>Also, the method in the blog post I linked to strips most information from the User-Agent (goatcounter uses the full header, according to their GDPR page), making it harder to identify users.</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="1" />
+              <span class='post-likes'>1 Like</span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="1" />
+              </div>
+
+          </div>
+          <div id='post_4' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/core/25/6_2.png" alt=""><span class="username"><span itemprop='name'>core</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-18T20:02:20Z' class='post-time'>
+                    August 18, 2020,  8:02pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-18T20:02:20Z'>
+              <span itemprop='position'>4</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>Ah. I see. Our webiste also pseudonymises IP addresses. I don’t recall the precision, though but it should be somewhere on <a href="https://github.com/privacylx/devops">our code</a>.</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="2" />
+              </div>
+
+          </div>
+          <div id='post_5' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../letter_avatar_proxy/v4/letter/p/bbce88/25.png" alt=""><span class="username"><span itemprop='name'>paulo</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-21T14:45:55Z' class='post-time'>
+                    August 21, 2020,  2:45pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-21T14:45:55Z'>
+              <span itemprop='position'>5</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>Wow, that’s amazing. Not the web analytics part, I didn’t find it, I mean the whole repository. You have your own mail and chat servers, etc, all easily deployed. A bit off-topic for this thread, but it reminds me of <a href="https://www.freedombox.org/" rel="nofollow noopener">Freedom Box</a> and similar projects, with which you can have your own node on the Internet. Of course, then you have the burden of managing the services. I never had the courage to run my own mail server, I’d be afraid to slip up on security or reliability. To get back on topic, I guess that is why most people use Google Analytics.</p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="1" />
+              </div>
+
+          </div>
+          <div id='post_6' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/core/25/6_2.png" alt=""><span class="username"><span itemprop='name'>core</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-21T16:20:20Z' class='post-time'>
+                    August 21, 2020,  4:20pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-21T16:20:20Z'>
+              <span itemprop='position'>6</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <aside class="quote no-group" data-username="paulo" data-post="5" data-topic="847">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../letter_avatar_proxy/v4/letter/p/bbce88/48.png" class="avatar"> paulo:</div>
+<blockquote>
+<p>Wow, that’s amazing. Not the web analytics part, I didn’t find it, I mean the whole repository.</p>
+</blockquote>
+</aside>
+<p>Happy to hear :). Kudos also to <span class="mention">@vasilis</span> who has contributed the most to it. We’ve put quite a significant effort into managing all our infrastructure.</p>
+<aside class="quote no-group" data-username="paulo" data-post="5" data-topic="847">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../letter_avatar_proxy/v4/letter/p/bbce88/48.png" class="avatar"> paulo:</div>
+<blockquote>
+<p>A bit off-topic for this thread, but it reminds me of <a href="https://www.freedombox.org/">Freedom Box</a> and similar projects, with which you can have your own node on the Internet.</p>
+</blockquote>
+</aside>
+<p>Quite similar indeed. At least one other member on this forum has a freedom box (as far as I’m aware). Ideally these things would be just plug-and-play, but in reality, they are not <img src="../../images/emoji/apple/frowning.png" title=":frowning:" class="emoji" alt=":frowning:" loading="lazy" width="20" height="20"></p>
+<aside class="quote no-group" data-username="paulo" data-post="5" data-topic="847">
+<div class="title">
+<div class="quote-controls"></div>
+<img loading="lazy" alt="" width="24" height="24" src="../../letter_avatar_proxy/v4/letter/p/bbce88/48.png" class="avatar"> paulo:</div>
+<blockquote>
+<p>I guess that is why most people use Google Analytics.</p>
+</blockquote>
+</aside>
+<p>Exactly. In a world where website owners don’t even consider the privacy of their users google analytics is probably the simplest, cheapest (for them!) solution…</p>
+<p>And that’s why 80% of websites have google trackers… Sad world <img src="../../images/emoji/apple/cry.png" title=":cry:" class="emoji" alt=":cry:" loading="lazy" width="20" height="20"></p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+          <div id='post_7' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../user_avatar/localhost/core/25/6_2.png" alt=""><span class="username"><span itemprop='name'>core</span></span>
+                
+              </span>
+
+
+                <link itemprop="image" href="../../uploads/default/original/1X/421c39da0e456c9f5fb88074d596b7b2bbf98b14.gif">
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-21T16:24:05Z' class='post-time'>
+                    August 21, 2020,  4:24pm
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-21T16:29:07Z'>
+              <span itemprop='position'>7</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>I can’t help but notice that goad counter is an excellent name. Maybe sheep counting would have been even better</p>
+<p><img src="../../uploads/default/original/1X/421c39da0e456c9f5fb88074d596b7b2bbf98b14.gif" alt="" data-base62-sha1="9qPZbNxfm7AXMOem7JjEfxoRemg" role="presentation" width="300" height="228" class="animated"></p>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="0" />
+              <span class='post-likes'></span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+          <div id='post_8' itemprop='comment' itemscope itemtype='http://schema.org/Comment' class='topic-body crawler-post'>
+            <div class='crawler-post-meta'>
+              <span class="creator" itemprop="author" itemscope itemtype="http://schema.org/Person">
+                <img class="avatar" width="45" height="45" src="../../letter_avatar_proxy/v4/letter/v/ccd318/25.png" alt=""><span class="username"><span itemprop='name'>vasilis</span></span>
+                
+              </span>
+
+
+
+              <span class="crawler-post-infos">
+                  <time itemprop='datePublished' datetime='2020-08-24T10:10:23Z' class='post-time'>
+                    August 24, 2020, 10:10am
+                  </time>
+                  <meta itemprop='dateModified' content='2020-08-24T10:10:23Z'>
+              <span itemprop='position'>8</span>
+              </span>
+            </div>
+            <div class='post' itemprop='text'>
+              <p>Here is the relevant IP mask used on the of <a href="https://privacylx.org">privacylx.org</a>:<br>
+</p><aside class="onebox githubblob">
+  <header class="source">
+      <a href="https://github.com/PrivacyLx/devops/blob/master/ansible/roles/website/defaults/main.yml#L23-L27" target="_blank">github.com</a>
+  </header>
+  <article class="onebox-body">
+    <h4><a href="https://github.com/PrivacyLx/devops/blob/master/ansible/roles/website/defaults/main.yml#L23-L27" target="_blank">PrivacyLx/devops/blob/master/ansible/roles/website/defaults/main.yml#L23-L27</a></h4>
+<pre class="onebox"><code class="lang-yml"><ol class="start lines" start="23" style="counter-reset: li-counter 22 ;">
+<li># ipmask enables masking IP addresses to comply with corporate or legal</li>
+<li># restrictions. The first argument is a mask for IPv4 addresses, and the second</li>
+<li># argument is a mask for IPv6 addresses. The IPv6 mask is optional; and if only</li>
+<li># IPv6 is to be masked, the IPv4 mask can be an empty string token.</li>
+<li>caddy_log_ipmask: "ipmask 0.0.0.255 ffff:ffff:ffff:ff00::"</li>
+</ol></code></pre>
+
+
+  </article>
+  <div class="onebox-metadata">
+    
+    
+  </div>
+  <div style="clear: both"></div>
+</aside>
+
+<p>Also, we do <strong>not</strong> keep/save logs in files:<br>
+</p><aside class="onebox githubblob">
+  <header class="source">
+      <a href="https://github.com/PrivacyLx/devops/blob/master/ansible/roles/website/templates/Caddyfile.j2#L7" target="_blank">github.com</a>
+  </header>
+  <article class="onebox-body">
+    <h4><a href="https://github.com/PrivacyLx/devops/blob/master/ansible/roles/website/templates/Caddyfile.j2#L7" target="_blank">PrivacyLx/devops/blob/master/ansible/roles/website/templates/Caddyfile.j2#L7</a></h4>
+<pre class="onebox"><code class="lang-j2"><ol class="start lines" start="1" style="counter-reset: li-counter 0 ;">
+<li>{% if (onion_services['privacylx-website-v2']|default('present') and onion_services['privacylx-website-v3']|default('present')) != 'absent' %}</li>
+<li>{{ website_host }} www.{{ website_host }} http://{{ onion_services['privacylx-website-v2']['onion_hostname'] }} http://{{ onion_services['privacylx-website-v3']['onion_hostname'] }} {</li>
+<li>{% else %}</li>
+<li>{{ website_host }} www.{{ website_host }} {</li>
+<li>{% endif %}</li>
+<li>    root {{ website_public }}</li>
+<li class="selected">    log / stdout {</li>
+<li>        {{ caddy_log_ipmask }}</li>
+<li>    }</li>
+<li>    gzip</li>
+<li>    tls {{ le_email }}</li>
+<li>    git {</li>
+<li>{% if caddy_git_interval %}</li>
+<li>    interval {{ caddy_git_interval }}</li>
+<li>{% endif %}</li>
+<li>    repo {{ website_git }}</li>
+<li>    args --recursive</li>
+</ol></code></pre>
+
+
+  </article>
+  <div class="onebox-metadata">
+    
+    
+  </div>
+  <div style="clear: both"></div>
+</aside>
+
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+              <meta itemprop="interactionType" content="http://schema.org/LikeAction"/>
+              <meta itemprop="userInteractionCount" content="2" />
+              <span class='post-likes'>2 Likes</span>
+            </div>
+
+            <div itemprop="interactionStatistic" itemscope itemtype="http://schema.org/InteractionCounter">
+                <meta itemprop="interactionType" content="http://schema.org/CommentAction"/>
+                <meta itemprop="userInteractionCount" content="0" />
+              </div>
+
+          </div>
+    </div>
+
+
+  
+
+
+
+
+    </div>
+    <footer class="container wrap">
+  <nav class='crawler-nav'>
+    <ul>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='../../index.html' itemprop="url">Home </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='../../categories.html' itemprop="url">Categories </a>
+        </span>
+      </li>
+      <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+        <span itemprop='name'>
+          <a href='../../guidelines.html' itemprop="url">FAQ/Guidelines </a>
+        </span>
+      </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='../../tos.html' itemprop="url">Terms of Service </a>
+          </span>
+        </li>
+        <li itemscope itemtype='http://schema.org/SiteNavigationElement'>
+          <span itemprop='name'>
+            <a href='../../privacy.html' itemprop="url">Privacy Policy </a>
+          </span>
+        </li>
+    </ul>
+  </nav>
+  <p class='powered-by-link'>Powered by <a href="https://www.discourse.org">Discourse</a>, archived as a static site</p>
+</footer>
+
+    
+    
+  </body>
+  
+</html>
